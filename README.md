@@ -12,6 +12,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/mani-codealchemist/Leetcode_Submission/tree/master/0215-kth-largest-element-in-an-array) |
 | [0283-move-zeroes](https://github.com/mani-codealchemist/Leetcode_Submission/tree/master/0283-move-zeroes) |
 | [0560-subarray-sum-equals-k](https://github.com/mani-codealchemist/Leetcode_Submission/tree/master/0560-subarray-sum-equals-k) |
+| [1046-last-stone-weight](https://github.com/mani-codealchemist/Leetcode_Submission/tree/master/1046-last-stone-weight) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/mani-codealchemist/Leetcode_Submission/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1732-find-the-highest-altitude](https://github.com/mani-codealchemist/Leetcode_Submission/tree/master/1732-find-the-highest-altitude) |
 | [1929-concatenation-of-array](https://github.com/mani-codealchemist/Leetcode_Submission/tree/master/1929-concatenation-of-array) |
@@ -152,6 +153,7 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/mani-codealchemist/Leetcode_Submission/tree/master/0215-kth-largest-element-in-an-array) |
+| [1046-last-stone-weight](https://github.com/mani-codealchemist/Leetcode_Submission/tree/master/1046-last-stone-weight) |
 ## Quickselect
 |  |
 | ------- |
